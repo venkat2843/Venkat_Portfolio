@@ -1,0 +1,14 @@
+{
+  "name": "venkat-portfolio-site",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://venkat2843.github.io/Venkat_Portfolio",
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  }
+}
