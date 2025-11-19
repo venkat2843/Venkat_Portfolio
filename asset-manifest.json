@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Venkat_Portfolio/static/css/main.db4231cb.css",
+    "main.js": "/Venkat_Portfolio/static/js/main.f19384e3.js",
+    "index.html": "/Venkat_Portfolio/index.html",
+    "main.db4231cb.css.map": "/Venkat_Portfolio/static/css/main.db4231cb.css.map",
+    "main.f19384e3.js.map": "/Venkat_Portfolio/static/js/main.f19384e3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db4231cb.css",
+    "static/js/main.f19384e3.js"
+  ]
+}
